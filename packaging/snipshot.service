@@ -1,0 +1,15 @@
+[Unit]
+Description=Snipshot screenshot shortcuts
+PartOf=graphical-session.target
+After=graphical-session-pre.target
+ConditionEnvironment=DISPLAY
+ConditionEnvironment=!XDG_SESSION_TYPE=wayland
+
+[Service]
+Type=exec
+ExecStart=%h/.local/bin/snipshot --daemon
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=graphical-session.target

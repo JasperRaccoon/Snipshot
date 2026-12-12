@@ -1,0 +1,24 @@
+[Desktop Entry]
+Type=Application
+Name=Snipshot
+GenericName=Screenshot
+Comment=Drag to capture part of your screen
+Exec="@BINARY@" --region
+Icon=camera-photo
+Terminal=false
+StartupNotify=false
+Categories=Graphics;
+Keywords=Screenshot;Capture;Snip;Crop;
+Actions=Desktop;Window;Screen;
+
+[Desktop Action Desktop]
+Name=Capture entire desktop
+Exec="@BINARY@" --full
+
+[Desktop Action Window]
+Name=Capture active window
+Exec="@BINARY@" --window
+
+[Desktop Action Screen]
+Name=Capture current display
+Exec="@BINARY@" --screen
